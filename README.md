@@ -91,7 +91,6 @@ certutil -hashfile qwwork-Setup-2.0.6.exe SHA256
 - [`docs/授权说明.md`](docs/授权说明.md) — 设备码、授权文件、续期与换机
 - [`docs/常见问题.md`](docs/常见问题.md) — 安装拦截、端口占用、连接失败、数据迁移
 - [`CHANGELOG.md`](CHANGELOG.md) — 版本更新记录
-- [`EULA.md`](EULA.md) — 使用许可与免责声明
 
 ---
 
