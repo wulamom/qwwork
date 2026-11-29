@@ -19,7 +19,7 @@
 | 2.0.4 | [南极企微框架-Setup-2.0.4.exe](../../releases) | 102.5 MB | 2026-11-29 | 历史版 |
 | 2.0.3 | [南极企微框架-Setup-2.0.3.exe](../../releases) | 102.5 MB | 2026-11-29 | 历史版 |
 
-> 下载链接以 Releases 页面为准，上表的 `../../releases` 是相对路径，换成 `https://github.com/<OWNER>/<REPO>/releases` 后可直接点击。
+> 下载链接以 Releases 页面为准，上表的 `../../releases` 是相对路径，换成 `https://github.com/wulamom/qwwork/releases` 后可直接点击。
 >
 > 每个安装包在 Release 说明里附带 SHA256 校验值，下载后可自行核对：
 > `certutil -hashfile 南极企微框架-Setup-2.0.6.exe SHA256`
